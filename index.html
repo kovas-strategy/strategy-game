@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>전략상황실: 차가운 머리, 뜨거운 마음</title>
+  <meta name="description" content="전략기획 OJT 게임 — 당신의 전략적 의사결정이 기업의 운명을 결정합니다" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♟️</text></svg>" />
+</head>
+<body>
+
+<!-- ===== APP WRAPPER ===== -->
+<div id="app">
+
+  <!-- ===== HEADER ===== -->
+  <header class="app-header">
+    <div class="header-logo">
+      <div class="logo-icon">♟</div>
+      <div>
+        <div class="logo-text">전략상황실</div>
+        <div class="logo-sub">Strategic Command Center</div>
+      </div>
+    </div>
+    <div class="header-round-info hidden" id="header-round-info">
+      <span class="round-badge" id="header-round-badge">ROUND 1 / 5</span>
+    </div>
+  </header>
+
+  <!-- ===== PROGRESS BAR ===== -->
+  <div class="progress-container hidden" id="progress-container">
+    <div class="progress-label">
+      <span class="progress-current">Round 1</span>
+      <span>5 Rounds</span>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" style="width: 20%"></div>
+    </div>
+    <div class="progress-steps">
+      <div class="step-dot active" title="Round 1: 대형 고객사 계약"></div>
+      <div class="step-dot" title="Round 2: 신시장 진입"></div>
+      <div class="step-dot" title="Round 3: 신사업 실행"></div>
+      <div class="step-dot" title="Round 4: 분쟁 &amp; 리스크 관리"></div>
+      <div class="step-dot" title="Round 5: 인사 &amp; 조직 전략"></div>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+
+    <!-- SCREEN: SETUP -->
+    <div id="screen-setup" class="screen-wrapper"></div>
+
+    <!-- SCREEN: ROUND -->
+    <div id="screen-round" class="screen-wrapper hidden"></div>
+
+    <!-- SCREEN: REVEAL -->
+    <div id="screen-reveal" class="screen-wrapper hidden"></div>
+
+    <!-- SCREEN: FINAL -->
+    <div id="screen-final" class="screen-wrapper hidden"></div>
+
+  </main>
+
+</div><!-- /#app -->
+
+<!-- ===== CONTROLLER PANEL ===== -->
+<aside class="controller-panel" id="controller-panel" role="complementary" aria-label="진행자 컨트롤 패널">
+  <div class="cp-header">
+    <h3><i class="fas fa-sliders-h"></i> &nbsp;진행자 패널</h3>
+    <button class="cp-close" id="cp-close-btn" title="패널 닫기">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+  <div class="cp-body">
+    <div style="color: var(--gray-600); font-size: 13px; text-align: center; padding: 20px 0;">
+      게임 시작 후 이용 가능합니다
+    </div>
+  </div>
+</aside>
+
+<!-- ===== CONTROLLER TOGGLE BUTTON ===== -->
+<button class="controller-toggle" id="controller-toggle" title="진행자 패널 열기/닫기" aria-label="진행자 컨트롤 패널 토글">
+  <i class="fas fa-sliders-h"></i>
+</button>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="js/gameData.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
